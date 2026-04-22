@@ -109,7 +109,7 @@ jobs:
         run: uv run pytest -m "not integration" --cov --cov-report=xml --cov-fail-under=60
 
       - name: Upload coverage
-        uses: codecov/codecov-action@v4
+        uses: codecov/codecov-action@v6
         if: always()
         with:
           files: ./coverage.xml
